@@ -19,7 +19,7 @@
 // using namespace std;
 // int main()
 // {
-//     unsigned int a= 19;
+// unsigned int a= 19;
 //     int age= 19;
 //     float height = 5.12f;
 //     double fee = 14.005656;
@@ -38,6 +38,8 @@
 //     cout << "Size of age: " << sizeof(age) << " bytes" << endl;
 //     return 0;
 // }
+
+
 
 // #include <iostream>
 // using namespace std;
@@ -260,3 +262,81 @@
 // }
 // return 0;
 // }
+
+
+// #include <iostream>
+// using namespace std;
+// int main()
+// {
+//     int i=1;
+//     do(
+//         cout << "Hello !" << endl;
+//         i++;
+//     )
+//      while (i<5);
+//     return 0;
+// }
+
+// #include <iostream>
+// using namespace std;
+// int main()
+// {
+//     int age=18;
+//     bool isCitizen=true;
+//     if (age >= 18 && isCitizen)
+//     {
+//         cout << "You are eligible to vote." << endl;
+//     }
+//     else
+//     {
+//         cout << "You are not eligible to vote." << endl;
+//     }
+//     return 0;
+// }
+
+
+
+// PF LAB assignment 1 <start>
+
+
+// #include <iostream>
+// #include <string> 
+// using namespace std;
+// int main()
+// {
+// string name= "Ali Hassan";
+// int age= 20;
+// int room_no= 101;
+// float temperature= 36.5;
+// string number= "03101713598";
+// cout << "Patient Record:" << endl;
+// cout << "Name: " << name << endl;
+// cout << "Age: " << age << endl;
+// cout << "Room Number: " << room_no << endl;
+// cout << "Patient Body Temperature: " << temperature << endl;
+// cout << "Emergency Contact Number: " << number << endl;
+// return 0;
+// }
+
+// #include <iostream>
+// using namespace std;
+// int main()
+// {
+//     int a,b,c,total;
+//     cout << "Enter price of burger:" << endl;
+//     cin >> a;
+//     cout << "Enter price of pizza:" << endl;
+//     cin >> b;
+//     cout << "Enter price of cold drink:" << endl;
+//     cin >> c;
+//     total= a+b+c;
+//     cout << "Total price of food is: " << total << endl;
+//     return 0;
+// }
+
+
+// PF LAB assignment 1 <end>
+
+
+
+
