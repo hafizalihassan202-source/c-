@@ -234,8 +234,6 @@
 //         break;
 //     default:
 //         cout << "Invalid input! Please enter a number between 1 and 7." << endl;
-
-
 // }
 // return 0;
 // }
@@ -338,5 +336,28 @@
 // PF LAB assignment 1 <end>
 
 
+#include <iostream>
+using namespace std;
+int main()
+{
+    string cars[5]= {"Volvo", "Toyota", "Honda", "Lambo", "Porsche"};
+
+cars[2]="LOVE";   // use to change item in array on specific index    
+
+// for(string car : cars)
+// {
+//     cout << car << endl;
+// }
+// cout << cars[4];
+
+for(int i=1; i<2; i++)
+{
+    cout << cars[i] << endl;
+}
+
+
+
+    return 0;
+}
 
 
