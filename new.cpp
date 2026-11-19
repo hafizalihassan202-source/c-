@@ -348,15 +348,13 @@ cars[2]="LOVE";   // use to change item in array on specific index
 // {
 //     cout << car << endl;
 // }
+
 // cout << cars[4];
 
 for(int i=1; i<2; i++)
 {
     cout << cars[i] << endl;
 }
-
-
-
     return 0;
 }
 
