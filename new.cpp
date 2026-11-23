@@ -336,26 +336,69 @@
 // PF LAB assignment 1 <end>
 
 
-#include <iostream>
-using namespace std;
-int main()
-{
-    string cars[5]= {"Volvo", "Toyota", "Honda", "Lambo", "Porsche"};
+// #include <iostream>
+// using namespace std;
+// int main()
+// {
+//     string cars[5]= {"Volvo", "Toyota", "Honda", "Lambo", "Porsche"};
 
-cars[2]="LOVE";   // use to change item in array on specific index    
+// cars[2]="LOVE";   // use to change item in array on specific index    
 
 // for(string car : cars)
 // {
 //     cout << car << endl;
 // }
 
-// cout << cars[4];
+// // cout << cars[4];
 
-for(int i=1; i<2; i++)
+// for(int i=1; i<2; i++)
+// {
+//     cout << cars[i] << endl;
+// }
+//     return 0;
+// }
+
+
+
+// #include <iostream>
+// using namespace std;
+// int main()
+// {
+//     int a=5;
+//     cout << "Initial value of a: " << a << endl;
+//     a++;
+//     cout << "Value of a after increment: " << a << endl;
+//     return 0;
+// }
+
+
+
+// #include <iostream>
+// using namespace std;
+// int main () 
+// {
+// string name [5]= {"BMW","Toyota","Havel","Alto","Ferrari"};
+// for(int i=0; i<5; i++) { 
+//     cout<< name[i]<< endl;
+// }
+// return 0;
+// }
+
+
+#include <iostream>
+#include <vector>
+using namespace std;
+int main()
 {
-    cout << cars[i] << endl;
-}
+    // vector <string> cars = {"Volvo", "Toyota", "Honda", "Lambo", "Porsche"};
+    // cars.push_back("Ferrari"); 
+    // cars.push_back("BMW");
+    // cout << cars[5] << endl;
+
+
+    vector <int> num = {1, 2, 3, 4, 5};
+num.push_back(6);
+num.push_back(7);
+cout << num[6] << endl; 
     return 0;
 }
-
-
