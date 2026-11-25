@@ -390,15 +390,20 @@
 using namespace std;
 int main()
 {
-    // vector <string> cars = {"Volvo", "Toyota", "Honda", "Lambo", "Porsche"};
-    // cars.push_back("Ferrari"); 
-    // cars.push_back("BMW");
+    vector <string> cars = {"Volvo", "Toyota", "Honda", "Lambo", "Porsche"};
+    cars.push_back("Ferrari"); 
+    cars.push_back("BMW");
     // cout << cars[5] << endl;
+for(int i=0; i<=6; i++)
+{
+    cout << cars[i] << endl;
+}
+
+//     vector <int> num = {1, 2, 3, 4, 5};
+// num.push_back(6);
+// num.push_back(7);
+// cout << num[6] << endl; 
 
 
-    vector <int> num = {1, 2, 3, 4, 5};
-num.push_back(6);
-num.push_back(7);
-cout << num[6] << endl; 
     return 0;
 }
