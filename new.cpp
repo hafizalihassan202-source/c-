@@ -211,12 +211,13 @@
 // cout << "Enter a number (1-7) to represent the day of the week: " ;
 // cin >> day;
 // switch (day) {
+    
 //     case 1:
 //         cout << "Monday" << endl;
-//         break;
+//         // break;
 //     case 2:
 //         cout << "Tuesday" << endl;
-//         break;
+//         // break;
 //     case 3:
 //         cout << "Wednesday" << endl;
 //         break;
@@ -385,25 +386,181 @@
 // }
 
 
+// #include <iostream>
+// #include <vector>
+// using namespace std;
+// int main()
+// {
+//     vector <string> cars = {"Volvo", "Toyota", "Honda", "Lambo", "Porsche"};
+//     cars.push_back("Ferrari"); 
+//     cars.push_back("BMW");
+//     // cout << cars[5] << endl;
+// for(int i=0; i<=6; i++)
+// {
+//     cout << cars[i] << endl;
+// }
+
+// //     vector <int> num = {1, 2, 3, 4, 5};
+// // num.push_back(6);
+// // num.push_back(7);
+// // cout << num[6] << endl; 
+
+
+//     return 0;
+// }
+
+ 
+// #include <iostream>
+// using namespace std;
+// int main()
+// {
+//     string name= "Ali Hassan";
+//     int age= 20;
+//     string city= "Faisalabad";
+//     cout << "My name is \t :" << name << "\n" << endl;
+//     cout << "My age is \t :" << age << "\n" << endl;
+//     cout << "I live in \t :" << city << "\n" << endl;
+//     cout << "\" This is a quote inside a string.\"" << endl;
+//     return 0;
+// }
+
+// #include <iostream>
+// using namespace std;
+// int main()
+// {
+//     int marks;
+//     cout << "Enter your marks: ";
+//     cin >> marks;
+//     if(marks >= 40)
+//     {
+//         cout << "You have passed the exam." << endl;
+//     }
+//     return 0;
+//     }
+
+    // #include <iostream>
+    // using namespace std;
+    // int main()
+    // {
+    //     int marks;
+    //     cout << "Enter your marks: ";
+    //     cin >> marks;
+    //     if(marks >= 60)
+    //     {
+    //         cout << "You have passed the exam." << endl;
+    //     }
+    //     else
+    //     {
+    //         cout << "You have failed the exam." << endl;
+    //     }
+    //     return 0;
+    // }
+
+    // Program for water tank level
+    
+
+    // #include <iostream>
+    // using namespace std;
+    // int main()
+    // {
+    //     int waterLevel; // in liters
+    //     int tankCapacity = 1000; // in liters
+    //     cout << "Enter the water level (in percentage): ";
+    //     cin >> waterLevel;
+    //     if(waterLevel < 200)
+    //     {
+    //         cout << "Warning: Water level is low!" << endl;
+    //     }
+    //     else if(waterLevel >= 200 && waterLevel <= 800)
+    //     {
+    //         cout << "Water level is normal." << endl;
+    //     }
+    //     else
+    //     {
+    //         cout << "Warning: Water level is high!" << endl;
+    //     }
+    //     cout << "Remaining addition of water to fill the tank is :" << tankCapacity - waterLevel << endl;
+    //     return 0;
+    // }
+// #include <iostream>
+// using namespace std;
+// int main()
+// {
+
+// int units, bill;
+// cout << "Ënter your comsumed units" << endl;
+// cin >> units;
+// if(units<=100)
+// {
+//     cout << "Unit price is 10 Rs" << endl;
+//     bill= units*10;
+//     cout << "Your bill is :" << bill << endl;
+// }
+// else if(units>100 && units<=200)
+// {
+//     cout << "Unit pice is 15 Rs" << endl;
+//     bill=units*15;
+//     cout << "Your bill is :" << bill << endl;
+
+// }
+// else
+// {
+//     cout << "Unit price is 20 Rs" << endl;
+//     bill=units*20;
+//     cout << "Your bill is :" << bill << endl;
+
+// }
+
+// return 0;
+
+// }
+
+
+// #include <iostream>
+// using namespace std;
+// int main()
+// {
+//     int a=5, b=10;
+//     if(a<=b)
+//     {
+//         cout << "a is equal than b" << endl;
+//     }
+    
+//     return 0;
+// }
+
+
 #include <iostream>
-#include <vector>
 using namespace std;
 int main()
 {
-    vector <string> cars = {"Volvo", "Toyota", "Honda", "Lambo", "Porsche"};
-    cars.push_back("Ferrari"); 
-    cars.push_back("BMW");
-    // cout << cars[5] << endl;
-for(int i=0; i<=6; i++)
-{
-    cout << cars[i] << endl;
-}
-
-//     vector <int> num = {1, 2, 3, 4, 5};
-// num.push_back(6);
-// num.push_back(7);
-// cout << num[6] << endl; 
-
-
-    return 0;
+    int roll_no;
+    cout << "Enter your roll number: ";
+    cin >> roll_no;
+    if(roll_no==101)
+    {
+        cout << "Your name is Ali Hassan" << endl;
+        cout << "Your age is 20" << endl;
+        cout << "Your a junior developer" << endl;
+        cout << "Your a student of BSCS" << endl;
+        
+    }
+    else if(roll_no==102)
+    {
+        cout << "Your name is Ahmed Ali" << endl;
+        cout << "Your age is 22" << endl;
+        cout << "Your a senior developer" << endl;
+        cout << "Your a student of BSCS" << endl;
+    }
+    else if(roll_no==103)
+    {
+        cout << "Your name is Ayesha Khan" << endl;
+        cout << "Your age is 25" << endl;
+        cout << "Your a lead developer" << endl;
+        cout << "Your a student of BSCS" << endl;
+    }
+    else
+    {
+        cout << "Record not found." << endl;
+    }
 }
