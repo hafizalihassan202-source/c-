@@ -530,37 +530,197 @@
 // }
 
 
-#include <iostream>
-using namespace std;
-int main()
-{
-    int roll_no;
-    cout << "Enter your roll number: ";
-    cin >> roll_no;
-    if(roll_no==101)
-    {
-        cout << "Your name is Ali Hassan" << endl;
-        cout << "Your age is 20" << endl;
-        cout << "Your a junior developer" << endl;
-        cout << "Your a student of BSCS" << endl;
+// #include <iostream>
+// using namespace std;
+// int main()
+// {
+//     int roll_no;
+//     cout << "Enter your roll number: ";
+//     cin >> roll_no;
+//     if(roll_no==101)
+//     {
+//         cout << "Your name is Ali Hassan" << endl;
+//         cout << "Your age is 20" << endl;
+//         cout << "Your a junior developer" << endl;
+//         cout << "Your a student of BSCS" << endl;
         
-    }
-    else if(roll_no==102)
-    {
-        cout << "Your name is Ahmed Ali" << endl;
-        cout << "Your age is 22" << endl;
-        cout << "Your a senior developer" << endl;
-        cout << "Your a student of BSCS" << endl;
-    }
-    else if(roll_no==103)
-    {
-        cout << "Your name is Ayesha Khan" << endl;
-        cout << "Your age is 25" << endl;
-        cout << "Your a lead developer" << endl;
-        cout << "Your a student of BSCS" << endl;
-    }
-    else
-    {
-        cout << "Record not found." << endl;
-    }
-}
+//     }
+//     else if(roll_no==102)
+//     {
+//         cout << "Your name is Ahmed Ali" << endl;
+//         cout << "Your age is 22" << endl;
+//         cout << "Your a senior developer" << endl;
+//         cout << "Your a student of BSCS" << endl;
+//     }
+//     else if(roll_no==103)
+//     {
+//         cout << "Your name is Ayesha Khan" << endl;
+//         cout << "Your age is 25" << endl;
+//         cout << "Your a lead developer" << endl;
+//         cout << "Your a student of BSCS" << endl;
+//     }
+//     else
+//     {
+//         cout << "Record not found." << endl;
+//     }
+// }
+
+
+
+// #include <iostream>
+// using namespace std;
+// int main()
+// {
+
+// int plate_number;
+
+// cout << "Enter the plate number: ";
+// cin >> plate_number;
+
+// switch (plate_number)
+// {
+//     case 4052:
+//         cout << "Car Model: Toyota Corolla" << endl;
+//         cout << "Owner: Ali Hassan" << endl;
+//         cout << "Color: White" << endl;
+//         break;
+//     case 4053:
+//         cout << "Car Model: Honda Civic" << endl;
+//         cout << "Owner: Ahmed Ali" << endl;
+//         cout << "Color: Black" << endl;
+//         break;
+//     case 4054:
+//         cout << "Car Model: Suzuki Swift" << endl;
+//         cout << "Owner: Ayesha Khan" << endl;
+//         cout << "Color: Red" << endl;
+//         break;
+//     default:
+//         cout << "Record not found." << endl;
+//         break;
+
+// }
+
+//     return 0;
+// }
+    
+
+//#include <iostream>
+//using namespace std;
+
+ //int main() {
+//     float price, total, discount = 0, finalBill;
+//     int quantity, member;
+ 
+//     cout << "Enter price of one item: ";
+//     cin >> price;
+//     cout << "Enter quantity: ";
+//     cin >> quantity;
+//     cout << "Member? (1 = yes, 0 = no): ";
+//     cin >> member;
+ 
+//     total = price * quantity;
+ 
+//     if (total > 5000 && quantity >= 2)
+//         discount = total * 10 / 100;
+//     else if (member == 1 || quantity >= 5)
+//         discount = total * 5 / 100;
+ 
+//     finalBill = total - discount;
+ 
+//     int fullBoxes = quantity / 6;
+//     int looseItems = quantity % 6;
+ 
+//     cout << "Total: " << total << endl;
+//     cout << "Discount: " << discount << endl;
+//     cout << "Final bill: " << finalBill << endl;
+//     cout << "Full boxes: " << fullBoxes << endl;
+//     cout << "Loose items: " << looseItems << endl;
+ 
+
+   // return 0;
+//}
+
+
+
+// #include <iostream>
+// using namespace std;
+// int main()
+// {
+
+// int i=0;
+
+// // for (i=0; i<5; i++)
+// // {
+// // cout << "Hello World!" << endl;
+// // }
+
+// while (i<5)
+// {
+//      i++;
+//     cout << "Hello World!" << endl;
+    
+// }
+
+
+
+//     return 0;
+// }
+
+
+
+
+// Question-1
+
+// #include <iostream>
+// using namespace std;
+// int main()
+// {
+
+// int marks=300;
+// while(marks>40)
+// {
+//     cout << "You have passed the exam." << endl;
+//     break;
+// }
+// return 0;
+// }
+
+
+
+ // Question-2
+
+// #include <iostream>
+// using namespace std;
+// int main()
+// {
+//     int marks;
+// cout << "Enter your marks: ";
+// cin >> marks;
+// do{
+//     if(marks>=90)
+//     {
+//         cout << "You have passed the exam." << endl;
+//     }
+// }
+// while(marks<60);
+
+//     return 0;
+// }
+
+// Question-3
+
+
+// #include <iostream>
+// using namespace std;
+// int main()
+// {
+//     int i=0;
+//     int odd_id;
+//     for(i=1; i<=100; i+=2)
+//     {
+// //   odd_id= i*2-1;
+//   cout << "Odd ID: " << i<< endl;
+//     }
+//     return 0;
+// }
+
